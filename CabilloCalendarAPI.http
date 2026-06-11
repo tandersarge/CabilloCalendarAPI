@@ -1,0 +1,6 @@
+@CabilloCalendarAPI_HostAddress = http://localhost:5084
+
+GET {{CabilloCalendarAPI_HostAddress}}/CalendarEvents/
+Accept: application/json
+
+###
